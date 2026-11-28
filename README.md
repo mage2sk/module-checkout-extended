@@ -6,6 +6,8 @@ The module targets the standard Magento (Knockout.js) checkout as shipped with t
 
 Product page: [kishansavaliya.com/magento-2-checkout-extended.html](https://kishansavaliya.com/magento-2-checkout-extended.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - 1, 2 or 3 column checkout layout with the order summary sidebar on the left or right, optionally sticky while scrolling.
