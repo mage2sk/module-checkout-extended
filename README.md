@@ -250,7 +250,7 @@ No database tables or columns are removed because the module creates none. Confi
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-checkout-extended.html](https://kishansavaliya.com/magento-2-checkout-extended.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-checkout-extended/issues)
 
