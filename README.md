@@ -35,7 +35,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4 to 2.4.8 (as published on the product page) |
 | Adobe Commerce | 2.4.4 to 2.4.8 (as published on the product page) |
-| PHP | 8.1, 8.2, 8.3, 8.4 (composer.json: `~8.1.0||~8.2.0||~8.3.0||~8.4.0`) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (composer.json: `~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0`) |
 | Themes | Luma and other themes that use the standard Magento Knockout checkout. No Hyva templates are shipped; Hyva Checkout is not supported. |
 
 Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/module-checkout` ^100.4, `magento/module-config` ^101.2, `magento/module-store` ^101.1, `magento/module-customer` ^103.0, `magento/module-newsletter` ^100.4, `magento/module-quote` ^101.2, `magento/module-payment` ^100.4, `magento/module-catalog-inventory` ^100.4, `magento/module-catalog` ^104.0, `magento/module-sales` ^103.0, `magento/module-backend` ^102.0.
@@ -43,7 +43,7 @@ Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8.
-- PHP 8.1, 8.2, 8.3 or 8.4.
+- PHP 8.1, 8.2, 8.3, 8.4 or 8.5.
 - `mage2kishan/module-core` ^1.0 (module `Panth_Core`), installed automatically by Composer. It provides the "Panth Extensions" configuration tab and admin menu that this module attaches to.
 - The Magento modules listed under Compatibility. `Magento_Sales` is used by the order note observer.
 - Optional: `Panth_AdvancedCart`. When it is installed with its own order notes feature enabled, this module hides its order note field and lets AdvancedCart handle the note.
