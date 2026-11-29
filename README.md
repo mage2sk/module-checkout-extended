@@ -254,6 +254,10 @@ No database tables or columns are removed because the module creates none. Confi
 - Email: kishansavaliyakb@gmail.com
 - Issues: [GitHub issues](https://github.com/mage2sk/module-checkout-extended/issues)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 [USER_GUIDE.md](USER_GUIDE.md) walks a store administrator through installation, verifying that the extension is active, every configuration group (General, Layout, Style, Cart & Order Summary, Newsletter Subscription, Order Note, Form Styles, Shipping, Payment, Billing, Custom Code), a recommended starter setup and troubleshooting.
